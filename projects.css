@@ -1,0 +1,53 @@
+ *{color:black;
+    margin:10px;
+    text-align: center;
+}
+body{
+    background-image: url(pic.3.jpg);
+    background-size:contain;
+    
+    height:110rem;
+    width:auto;
+    text-align: center;
+    padding-top:1rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+.container{
+    text-align: left;
+}
+p{
+    font-size: 2rem;
+    text-align: left;
+
+}
+h1{
+    font-size: 6rem;
+    background-color: black;
+    color: white;
+    height:max-content;
+    width:auto;
+}
+.heading{
+    font-size: 4rem;
+   
+    text-decoration: 2px black wavy;
+    list-style: symbols();
+    text-align:left;
+}
+button{
+    background-color: palevioletred;
+    color: black;
+    opacity:1;
+    height:2rem;
+    width:5rem;
+}
+button:hover{
+    opacity:0.5;
+cursor:pointer;
+}
+button:active{
+    opacity:1;
+    background-color: green;
+    cursor:pointer;
+}

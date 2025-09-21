@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lets work Together</title>
+</head>
+<link rel="stylesheet" href="let.css">
+<body>
+    
+</body>
+</html>
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <h2>Let’s Work Together</h2>
+    <p>Have a project in mind or want to collaborate? Drop me a message below.</p>
+    
+    <form id="contactForm" action="https://formspree.io/f/yourFormID" method="POST" class="contact-form">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+      <div class="form-group">
+        <input type="text" name="subject" placeholder="Subject">
+      </div>
+      <div class="form-group">
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <!-- Success Message -->
+    <div id="successMsg">✅ Thank you! Your message has been sent successfully.</div>
+  </div>
+</section>
+
+<script>
+  const form = document.getElementById("contactForm");
+  const successMsg = document.getElementById("successMsg");
+
+  form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+    const formData = new FormData(form);
+
+    const response = await fetch(form.action, {
+      method: form.method,
+      body: formData,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (response.ok) {
+      form.reset();
+      successMsg.style.display = "block";
+      successMsg.classList.add("show");
+    } else {
+      alert("❌ Oops! Something went wrong. Please try again.");
+    }
+  });
+</script>

@@ -1,0 +1,62 @@
+body{
+    background-image: url(pic.3.jpg);
+    background-size: cover;
+    height:auto;
+    width:auto;}
+*{
+    margin: 0px;
+    padding: 0px;
+    text-transform: capitalize;
+}
+
+
+ body h1{ padding-top: 1rem;
+    font-size: 4rem;
+    width:auto;
+    background-color: black;
+    color:white;
+    height: 5.5rem;
+    text-align: center;
+    top:0px;
+
+}
+pre{
+    font-size: 1.2rem;
+
+}
+.text{margin-top: 1.5rem;
+
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-decoration: double;
+
+}
+
+a{
+    color:blue;
+    cursor:pointer;
+
+}
+.letters{font-size: 1.5rem;
+
+    display: flex;
+    flex-direction: row;
+    gap:9rem;
+
+}
+h2{
+    text-align: right;
+    font-size: 2rem;
+}
+.anchor{
+    display: flex;
+    flex-direction: row;
+    
+    margin-top: 2rem;
+    justify-content:center;
+    align-items: center;
+    gap: 9rem;
+    
+
+}

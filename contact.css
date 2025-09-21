@@ -1,0 +1,114 @@
+*{
+    
+    color: black;
+    font: 5rem;
+    text-align: right;
+
+}
+body{
+    background-image: url(pic.3.jpg);
+    background-size: cover;
+}
+
+
+
+form{
+    position: fixed;
+    top: 5rem;
+    left:35rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 30rem;
+    width:30rem;
+
+   
+
+
+
+}
+
+img{
+    height: 35rem;
+    width: 30rem;
+    position: fixed;
+    top: 3rem;
+    left: 1rem;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    text-transform: none;
+    position: fixed;
+    top:30rem;
+    left:40rem;
+    font-size: 2rem;
+    padding-bottom: 2%;
+}
+.links a:active{
+    color:blue;
+    font:2.5rem;
+    cursor:pointer;
+    opacity: 0.75;
+}
+.footer{height: 4rem;
+    width:100%;
+    position:fixed;
+    bottom: 0px;
+    
+    background-color: grey;
+    color: white;
+    text-align: right;
+    
+    font-size: 2rem;
+    padding-bottom: 2%;
+    padding-right: 2%;
+
+    
+
+}
+.footer a {
+    background-color: grey;
+    color:blue;
+    padding-right: 2%;
+}
+form h4{
+    font: 3rem;
+    font-weight: bolder;
+}
+form button{
+    background-color: green;
+    border-radius: 20%;
+    color: black;
+padding:2%;
+height:1.5;
+width:5rem;
+font: 50%;
+border:2px solid white;
+text-align: center;
+    
+}
+form button:hover{
+    opacity:.5;
+
+}
+form button:active{
+    opacity:1;
+    background-color: blue;
+    color:green;
+
+
+}
+header{
+    text-transform: capitalize;
+    position: fixed;
+    top:0rem;
+    left:33rem;
+    height:5rem;
+    width:100%;
+    text-align: start;
+    font-size: 4rem;
+    
+    
+}
